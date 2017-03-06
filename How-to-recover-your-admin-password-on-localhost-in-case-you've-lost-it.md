@@ -1,0 +1,1 @@
+http://www.hongkiat.com/blog/how-to-recover-lost-wordpress-localhost-password/
